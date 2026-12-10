@@ -1,176 +1,149 @@
+<!-- ============================================================
+  README DE PERFIL - PENTESTER
+  Troque tudo que estiver como SEU_... pelas suas informações.
+  Para funcionar, crie um repositório PÚBLICO com o MESMO nome
+  do seu usuário do GitHub e coloque este arquivo nele.
+============================================================ -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=200&section=header&text=%5BAdeilton%20kali%5D&fontSize=42&fontColor=E8F1F2&animation=fadeIn&desc=Aspiring%20Data%20Engineer%20%7C%20Cybersecurity%20Background&descAlignY=62&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00ff41&height=220&section=header&text=Adeilton%20Soares&fontSize=60&fontColor=00ff41&animation=fadeIn&fontAlignY=38&desc=Pentester%20%7C%20Ciberseguran%C3%A7a%20Ofensiva&descSize=20&descColor=c9d1d9&descAlignY=58" alt="Banner" />
 
-<!-- Replace [YOUR NAME] in the banner URL above (and everywhere else in this file) with your real name -->
-
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=2C5364&center=true&vCenter=true&width=650&lines=Building+data+pipelines%2C+one+ETL+at+a+time;Python+%7C+SQL+%7C+PySpark+%7C+Apache+Airflow;Cybersecurity+background+%E2%86%92+Data+Engineering+focus;Currently+learning%3A+AWS+%26+Cloud+fundamentals" alt="Typing SVG"/>
-
-</div>
-
-<p align="center">
-  <a href="https://github.com/Adeiltonkali"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/adeilton-junior-571aa436b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:adeilton.infosec@gmail.com"><img src="https://img.shields.io/badge/Email-2C5364?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=00FF41&center=true&vCenter=true&width=640&lines=%24+whoami;Pentester+%7C+Red+Team+Enthusiast;Quebrando+sistemas+para+torn%C3%A1-los+mais+seguros;C+%7C+Python+%7C+SQL;Try+Harder." alt="Typing SVG" />
+</a>
 
 <br/>
 
-## 🧭 About
+![Perfil](https://komarev.com/ghpvc/?username=AdeiltonKali&label=Visitas&color=00ff41&style=for-the-badge)
 
-I'm a student working toward a career in **Data Engineering** — building the skills to move, transform, and store data reliably: pipelines, orchestration, processing, and the databases underneath all of it.
-
-Alongside that, I have practical background in **cybersecurity and offensive security** (network reconnaissance, enumeration, credential auditing). It's not the direction I'm building my career around, but it shapes how I approach systems, Linux, and infrastructure — which matters more in data engineering than people usually expect.
-
-<table>
-<tr>
-<td width="60%" valign="top">
-
-**What I'm focused on right now:**
-- Strengthening my foundation in Python, SQL, and data processing
-- Building end-to-end pipelines with Airflow and PySpark
-- Getting comfortable with cloud fundamentals (AWS) and data modeling
-- Documenting real projects instead of just tutorials
-
-</td>
-<td width="40%" valign="top">
-
-| | |
-|---|---|
-| 🎯 **Focus** | Data Engineering |
-| 🧩 **Secondary axis** | Cybersecurity / Pentest |
-| 📚 **Status** | Student |
-| 🛠️ **Building** | Pipelines & ETL projects |
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
-## 🛤️ From Security to Data
+## 🕵️ whoami
 
-My starting point wasn't data pipelines — it was terminals, port scans, and figuring out how systems fail. Tools like **Nmap**, **Amass**, and **Hydra** taught me to think in terms of enumeration, attack surface, and automation long before I wrote my first DAG.
+```python
+class Pentester:
+    def __init__(self):
+        self.nome = "Adeilton"
+        self.funcao = "Pentester"
+        self.localizacao = "Bahia, Brasil 🇧🇷"
+        self.linguagens = ["C", "Python", "SQL"]
+        self.foco = ["Pentest", "Segurança Ofensiva", "Análise de Vulnerabilidades"]
+        self.lema = "Try Harder."
 
-That background turns out to be useful in an unexpected way: Linux internals, networking, and scripting translate directly into orchestration, infrastructure, and the operational side of data engineering — the parts that don't show up in beginner tutorials.
-
-**Data Engineering is where I'm putting my main effort.** Cybersecurity is the lens I bring to it, not a competing path.
-
----
-
-## ⚙️ Data Engineering
-
-**Languages**
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge"/>
-</p>
-
-**Core toolkit (hands-on)**
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-</p>
-
-**🌱 Currently studying / building toward**
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-</p>
-
-<p align="center"><sub>Data Pipelines · ETL / ELT · Data Processing · Data Modeling · Cloud Fundamentals · Big Data</sub></p>
+    def missao(self):
+        return "Encontrar as falhas antes que alguém mal-intencionado encontre."
+```
 
 ---
 
-## 🛡️ Cybersecurity (Secondary Axis)
+## 🧰 Arsenal
 
-Practical, hands-on experience with tools used for reconnaissance, enumeration, and credential auditing:
+### 💻 Linguagens
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Nmap-1B1B2F?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/HTTPX-1B1B2F?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Amass-1B1B2F?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Subfinder-1B1B2F?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/John_the_Ripper-1B1B2F?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Hydra-1B1B2F?style=for-the-badge"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=c,python,bash&theme=dark" alt="Linguagens" />
+  <img src="https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=00ff41" alt="SQL" />
 </p>
 
-<p align="center"><sub>Recon & enumeration: Nmap, Amass, Subfinder, HTTPX &nbsp;·&nbsp; Credential auditing: John the Ripper, Hydra</sub></p>
+### 🗄️ Bancos de dados
 
----
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🔎 Financial Fraud Detection
-
-Data engineering / analysis project focused on detecting fraudulent financial transactions. Built around a data processing pipeline using **PySpark**, orchestrated with **Apache Airflow**, with **PostgreSQL** as the storage layer and **Docker** for environment consistency.
-
-`Python` `PySpark` `Airflow` `PostgreSQL` `ETL` `Data Processing` `APIs` `Docker`
-
-[🔗 Repository](https://github.com/Adeiltonkali/Financial_fraud_detection) <!-- ADD YOUR REPO LINK HERE -->
-
-</td>
-<td width="50%" valign="top">
-
-### 🔁 ETL Pipeline
-
-An ETL pipeline that collects data from external APIs, transforms and processes it with **Python** and **Pandas**, and loads it into a **PostgreSQL** database.
-
-`Python` `Pandas` `PostgreSQL` `APIs`
-
-[🔗 Repository](https://github.com/Adeiltonkali/Basic-Pipeline-ETL) <!-- ADD YOUR REPO LINK HERE -->
-
-</td>
-</tr>
-</table>
-
-<!-- To add a new project: copy one of the <td>...</td> blocks above and edit its content. -->
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Adeiltonkali&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adeiltonkali&layout=compact&theme=tokyonight&hide_border=true" width="48%"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite&theme=dark" alt="Bancos de dados" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Adeiltonkali&theme=tokyonight&hide_border=true" width="60%"/>
+### 🛠️ Ferramentas e ambiente
+
+<!-- Edite: deixe só o que você realmente usa -->
+<p>
+  <img src="https://img.shields.io/badge/Parrot_OS-0d1117?style=for-the-badge&logo=parrotsecurity&logoColor=00ff41" alt="Parrot OS" />
+  <img src="https://img.shields.io/badge/Burp_Suite-0d1117?style=for-the-badge&logo=burpsuite&logoColor=00ff41" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Nmap-0d1117?style=for-the-badge&logoColor=00ff41" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Metasploit-0d1117?style=for-the-badge&logo=metasploit&logoColor=00ff41" alt="Metasploit" />
+  <img src="https://img.shields.io/badge/Wireshark-0d1117?style=for-the-badge&logo=wireshark&logoColor=00ff41" alt="Wireshark" />
+  <img src="https://skillicons.dev/icons?i=linux,git,github,docker&theme=dark" alt="Outras" />
 </p>
 
 ---
 
-## 🎯 What I'm Working Toward
+## 🎯 Áreas de atuação
 
-Short term, I'm deepening my understanding of cloud infrastructure (AWS), data modeling, and orchestration patterns — the pieces that separate a working pipeline from a production-ready one.
+<!-- Edite conforme a sua realidade -->
+- 🌐 Pentest em aplicações web (OWASP Top 10)
+- 🖧 Pentest de infraestrutura e redes
+- 💉 SQL Injection e exploração de bancos de dados
+- 🐍 Automação e criação de ferramentas de segurança em Python
+- ⚙️ Análise de baixo nível e conceitos de memória com C
+- 📝 Elaboração de relatórios técnicos e recomendações de correção
 
-Longer term, I want to work as a Data Engineer on systems where reliability and scale actually matter, bringing a security-conscious perspective that's uncommon on most data teams.
+---
+
+## 🔭 Atualmente
+
+- 🔐 Trabalhando como **Pentester** na LETROIT
+- 📚 Estudando: Access Control
+- 🧪 Praticando em: Hack The Box / TryHackMe / laboratórios próprios
+- 🎓 Meta: OSCP
+
+---
+
+## 📌 Projetos em destaque
+
+<!-- Troque pelos seus repositórios reais -->
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| [🔎 Automated-Recon-Framework](https://github.com/Adeiltonkali/Automated-Recon-Framework) | Domain Recon Automation | `Python` |
+| [🛡️ MyOS](https://github.com/SEU_USUARIO/nome-do-projeto-2) | Kernel Project in Progress.. | `C` |
+| [💾 Financial Fraud Detection](https://github.com/Adeiltonkali/Financial_fraud_detection) | Data Engineering Pipeline | `Python` `SQL` |
+
+---
+
+## 🏆 Plataformas e certificações
+
+<!-- Coloque só o que você tem. Troque os links pelos seus perfis. -->
+<p>
+  <a href="https://profile.hackthebox.com/profile/01a1b5c4-af8d-7321-8d8c-9960bf346f9d?utm_medium=copy_url"><img src="https://img.shields.io/badge/Hack_The_Box-0d1117?style=for-the-badge&logo=hackthebox&logoColor=00ff41" alt="Hack The Box" /></a>
+  <a href="https://tryhackme.com/p/Adeiltonkali"><img src="https://img.shields.io/badge/TryHackMe-0d1117?style=for-the-badge&logo=tryhackme&logoColor=00ff41" alt="TryHackMe" /></a>
+</p>
+
+---
+
+## 📊 Estatísticas
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Adeiltonkali&show_icons=true&hide_border=false&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9&icon_color=00ff41&border_color=00ff41" alt="Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adeiltonkali&layout=compact&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9&border_color=00ff41" alt="Top linguagens" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Adeiltonkali&background=0d1117&ring=00ff41&fire=00ff41&currStreakLabel=00ff41&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e&stroke=00ff41&border=00ff41" alt="Streak" />
+
+</div>
+
+---
+
+## 📫 Contato
+
+<p align="center">
+  <a href="www.linkedin.com/in/adeilton-junior-571aa436b"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ff41" alt="LinkedIn" /></a>
+  <a href="mailto:adeilton.infosec@gmail.com"><img src="https://img.shields.io/badge/E--mail-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff41" alt="E-mail" /></a>
+  <a href="https://mulberry-pick-baa.notion.site/Apresenta-o-4225bcf6ae3d808181eaeb928ad27003"><img src="https://img.shields.io/badge/Blog-0d1117?style=for-the-badge&logo=rss&logoColor=00ff41" alt="Blog" /></a>
+</p>
 
 ---
 
 <div align="center">
 
-### 📫 Let's Connect
+> ⚠️ **Aviso ético:** todo o conteúdo e as ferramentas deste perfil são para fins **educacionais e de testes autorizados**.
+> Nunca teste sistemas sem permissão explícita por escrito.
 
-<a href="https://github.com/Adeiltonkali"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/adeilton-junior-571aa436b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:adeilton.infosec@gmail.com"><img src="https://img.shields.io/badge/Email-2C5364?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<!-- ADD YOUR PORTFOLIO LINK HERE -->
+```bash
+$ echo "Hack the planet, mas com autorização. 😉"
+```
 
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,100:0F2027&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,100:0d1117&height=120&section=footer" alt="Footer" />
 
 </div>
