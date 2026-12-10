@@ -95,7 +95,7 @@ class Pentester:
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | [🔎 Automated-Recon-Framework](https://github.com/Adeiltonkali/Automated-Recon-Framework) | Domain Recon Automation | `Python` |
-| [🛡️ MyOS](https://github.com/SEU_USUARIO/nome-do-projeto-2) | Kernel Project in Progress.. | `C` |
+| [🛡️ MyOS](https://github.com/Adeiltonkali/MyOS) | Kernel Project in Progress.. | `C` |
 | [💾 Financial Fraud Detection](https://github.com/Adeiltonkali/Financial_fraud_detection) | Data Engineering Pipeline | `Python` `SQL` |
 
 ---
